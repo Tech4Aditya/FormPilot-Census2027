@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.formpilot.census.app-debug-53:/xml_accessibility_service_config.xml.flat",
+        "source": "com.formpilot.census.app-main-55:/xml/accessibility_service_config.xml"
+    }
+]
